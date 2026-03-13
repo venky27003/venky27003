@@ -9,7 +9,7 @@
 <h3>🚀 Software Developer &nbsp;|&nbsp; Full Stack &nbsp;|&nbsp; React · Node.js · Docker · Kubernetes</h3>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%F0%9F%9A%80;React+%26+Node.js+Builder+%E2%9A%9B%EF%B8%8F;Docker+%26+Kubernetes+Practitioner+%F0%9F%90%B3;Chatbot+%26+ML+Explorer+%F0%9F%A4%96;Problem+Solver+%26+Team+Lead+%F0%9F%92%AA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%F0%9F%9A%80;React+%26+Node.js+Builder+%E2%9A%9B%EF%B8%8F;Docker+%26+Kubernetes+%F0%9F%90%B3;Chatbot+%26+ML+Explorer+%F0%9F%A4%96;Problem+Solver+%26+Team+Lead+%F0%9F%92%AA" alt="Typing SVG" />
 </a>
 
 <br/><br/>
