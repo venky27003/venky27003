@@ -1,9 +1,15 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Venkatesh%20R%20Patil&fontSize=52&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20React%20%26%20Node.js&descAlignY=58&fontColor=ffffff&descColor=a8d8ea" />
+<!-- Header -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=1&pause=999999&color=58A6FF&center=true&vCenter=true&repeat=false&width=800&height=80&lines=Hi+%F0%9F%91%8B+I'm+Venkatesh+R+Patil">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=1&pause=999999&color=0f2027&center=true&vCenter=true&repeat=false&width=800&height=80&lines=Hi+%F0%9F%91%8B+I'm+Venkatesh+R+Patil">
+</picture>
+
+<h3>🚀 Software Developer &nbsp;|&nbsp; Full Stack &nbsp;|&nbsp; React · Node.js · Docker · Kubernetes</h3>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%F0%9F%9A%80;React+%26+Node.js+Builder+%E2%9A%9B%EF%B8%8F;Problem+Solver+%26+Team+Lead+%F0%9F%92%AA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%F0%9F%9A%80;React+%26+Node.js+Builder+%E2%9A%9B%EF%B8%8F;Docker+%26+Kubernetes+Practitioner+%F0%9F%90%B3;Chatbot+%26+ML+Explorer+%F0%9F%A4%96;Problem+Solver+%26+Team+Lead+%F0%9F%92%AA" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -24,7 +30,7 @@ role:      Software Developer (Full Stack)
 location:  Bangalore, Karnataka
 education: B.Tech — Computer Science Engineering, GITAM University (2020–2024)
 currently: Full Stack Developer Intern @ Caze Labs (Feb 2025 – Present)
-passions:  [React, Node.js, Chatbots, Machine Learning, Problem Solving]
+passions:  [React, Node.js, Docker, Kubernetes, Chatbots, Machine Learning]
 languages: [English, Kannada, Hindi, Telugu]
 goal:      Build meaningful software in collaborative & dynamic teams
 ```
@@ -58,6 +64,12 @@ goal:      Build meaningful software in collaborative & dynamic teams
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Data Science](https://img.shields.io/badge/Data%20Science-150458?style=for-the-badge&logo=anaconda&logoColor=white)
 
+**Cloud & DevOps**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
 **Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -70,15 +82,11 @@ goal:      Build meaningful software in collaborative & dynamic teams
 
 ## 💼 Work Experience
 
-### 🏢 Caze Labs — Full Stack Developer Intern *(Feb 2025 – Present)*
+### 🏢 Caze Labs — Software Engineer *(Feb 2025 – Present)*
 - ⚛️ Built and maintained web applications using **React.js & JavaScript** with responsive, dynamic UI components
 - 🔗 Integrated **RESTful APIs** for real-time data updates and seamless user interactions
 - 🤝 Collaborated on **code reviews, debugging & performance optimization**
 - 🚀 Used **GitHub** for version control and hands-on deployment workflows
-
-### 🏢 Oasis Infobyte — Web Development Intern *(May 2023 – Aug 2023)*
-- ✅ Completed a 3-month internship focused on planning, reporting, and delivery
-- 📋 Gained experience in task delegation and working under deadlines
 
 ---
 
@@ -106,9 +114,10 @@ goal:      Build meaningful software in collaborative & dynamic teams
 | CBSE (Secondary Education) | Jawahar Navodaya Vidyalaya | 2013 – 2020 |
 
 
+
 ## 💬 Ask Me About
 
-`React` &nbsp; `Node.js` &nbsp; `JavaScript` &nbsp; `REST APIs` &nbsp; `Python` &nbsp; `Machine Learning` &nbsp; `DBMS & SQL` &nbsp; `Git` &nbsp; `Chatbot Development` &nbsp; `Full Stack Architecture`
+`React` &nbsp; `Node.js` &nbsp; `JavaScript` &nbsp; `REST APIs` &nbsp; `Docker` &nbsp; `Kubernetes` &nbsp; `Python` &nbsp; `Machine Learning` &nbsp; `DBMS & SQL` &nbsp; `Git` &nbsp; `Chatbot Development` &nbsp; `Full Stack Architecture`
 
 ---
 
@@ -116,6 +125,7 @@ goal:      Build meaningful software in collaborative & dynamic teams
 
 🌟 *Open to full-time roles and collaborations in Full Stack Development, ML, or Developer Tools*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
+---
+*Thanks for visiting! Let's build something great together.* 🚀
 
 </div>
